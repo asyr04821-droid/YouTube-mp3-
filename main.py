@@ -157,6 +157,7 @@ def main():
 
     app = Application.builder().token(BOT_TOKEN).build()
 
+    port = int(os.environ.get("PORT", 8080))
     app.add_handler(CommandHandler("start", start))
     app.add_handler(CommandHandler("help", help_command))
     app.add_handler(CommandHandler("mp3", choose_mp3))
