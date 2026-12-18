@@ -169,7 +169,7 @@ def main():
 
     print("ARNET AI BOT STARTED!")
 
-    app.run_polling()
+    app.run_polling(port=port)
 
 
 if __name__ == "__main__":
